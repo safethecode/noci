@@ -1,19 +1,19 @@
 {
   "name": "tweezers",
   "category": "personal-care",
-  "description": "Two full tweezer arms joined at a rounded spring.",
+  "description": "Two long tweezer arms with inward-angled gripping tips.",
   "tags": ["tweezers", "grooming", "care"],
   "directional": false,
-  "useCase": "Two full tweezer arms joined at a rounded spring.",
+  "useCase": "Identify tweezers in grooming tools or personal care settings.",
   "misuse": "Pair this symbol with a clear label when its meaning depends on context.",
   "optical": {
     "16": {
-      "offset": [0, 0],
-      "reason": "The full rounded spring stays inside the drawing frame; both slanted tips and the hollow metal body remain clear."
+      "offset": [0.5, -0.25],
+      "reason": "A small shift right and upward centers the angled tool. The rounded spring joins both long arms smoothly, and the short gripping tips stay separated."
     },
     "24": {
-      "offset": [0, 0],
-      "reason": "The complete hollow metal body and both slanted tips retain larger clear openings."
+      "offset": [0.75, -0.375],
+      "reason": "A small shift right and upward centers the angled tool. Both long arms and the short inward-angled tips retain clear separation."
     }
   }
 }
