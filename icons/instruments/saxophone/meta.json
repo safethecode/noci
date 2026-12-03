@@ -1,19 +1,19 @@
 {
   "name": "saxophone",
   "category": "instruments",
-  "description": "A saxophone or a saxophone instrument part.",
+  "description": "A saxophone with a curved neck, long body and flared bell.",
   "tags": ["saxophone", "reed", "jazz"],
   "directional": false,
-  "useCase": "A saxophone or a saxophone instrument part.",
+  "useCase": "Identify a saxophone in music lessons or instrument lists.",
   "misuse": "Pair this symbol with a clear label when its meaning depends on context.",
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "reason": "A curved neck and a long body lead into an open flared bell, keeping the profile readable without small keys."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "Expanded clearances inside the 18 × 18 drawing frame."
+      "reason": "The flared bell stays open, with clear space around the inner wall and the U-shaped bow."
     }
   }
 }
