@@ -1,19 +1,19 @@
 {
   "name": "ungroup",
   "category": "editing",
-  "description": "A square and a circle with arrows pointing out from their former group.",
+  "description": "Two overlapping objects with separate selection handles.",
   "tags": ["ungroup", "objects", "selection"],
   "directional": false,
   "useCase": "Release grouped objects so they can be edited separately.",
-  "misuse": "Use a label to distinguish object grouping from alignment or navigation.",
+  "misuse": "Use a label to distinguish object grouping from copying or combining shapes.",
   "optical": {
     "16": {
-      "offset": [0, 0],
-      "reason": "Two outward arrows begin inside distinct square and circle object markers."
+      "offset": [-0.125, -0.125],
+      "reason": "Without the shared boundary, the same object pair is enlarged to show each selection. A slight shift up and left balances the handles."
     },
     "24": {
-      "offset": [0, 0],
-      "reason": "Longer arrows retain the same separate objects and outward release direction."
+      "offset": [-0.1875, -0.1875],
+      "reason": "The enlarged objects preserve their proportions and overlap. A slight shift up and left balances the separate selections, and the outward handles keep both interiors clear."
     }
   }
 }

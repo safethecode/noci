@@ -1,19 +1,19 @@
 {
   "name": "group",
   "category": "editing",
-  "description": "A shared selection boundary around a square and a circle.",
+  "description": "Two overlapping objects enclosed by one selection boundary.",
   "tags": ["group", "objects", "selection"],
   "directional": false,
   "useCase": "Group selected objects so they move and edit together.",
-  "misuse": "Use a label to distinguish object grouping from alignment or navigation.",
+  "misuse": "Use a label to distinguish object grouping from copying or combining shapes.",
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Four corner brackets enclose two distinct object markers with open space around them."
+      "reason": "One continuous boundary selects both intact objects. Open counters keep the overlapping pair legible at 16px."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "Longer corner brackets leave the larger square and circle clearly separated."
+      "reason": "The shared boundary stays clear of both object outlines while preserving their relative positions."
     }
   }
 }
