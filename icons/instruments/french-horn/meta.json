@@ -1,19 +1,19 @@
 {
   "name": "french-horn",
   "category": "instruments",
-  "description": "A French horn or a coiled brass instrument part.",
+  "description": "A French horn with a circular coil, return tube and flared bell.",
   "tags": ["horn", "brass", "orchestra"],
   "directional": false,
-  "useCase": "A French horn or a coiled brass instrument part.",
+  "useCase": "Identify the French horn in orchestral music or instrument choices.",
   "misuse": "Pair this symbol with a clear label when its meaning depends on context.",
   "optical": {
     "16": {
-      "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "offset": [0, 0.5],
+      "reason": "The coiled return and tilted bell opening stay clear at 16px. A small downward shift balances the bell and leadpipe."
     },
     "24": {
-      "offset": [0, 0],
-      "reason": "Expanded clearances inside the 18 × 18 drawing frame."
+      "offset": [0, 0.75],
+      "reason": "The wider coil and open bell retain the same proportions. A small downward shift centers the instrument beside text."
     }
   }
 }
