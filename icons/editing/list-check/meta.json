@@ -1,19 +1,19 @@
 {
   "name": "list-check",
   "category": "editing",
-  "description": "Create a checklist.",
+  "description": "A three-row checklist with a checkmark beside each item.",
   "tags": ["list", "checklist", "tasks"],
   "directional": false,
-  "useCase": "Create a checklist.",
-  "misuse": "Pair this symbol with a clear label when its meaning depends on context.",
+  "useCase": "Identify checklists, task review or completed task lists.",
+  "misuse": "Use a label to distinguish a checklist from an action that marks every task complete.",
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "reason": "Three evenly spaced rows pair open checkmarks with aligned text strokes. The complete list is centered in the drawing frame."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "Expanded clearances inside the 18 × 18 drawing frame."
+      "reason": "The wider text column keeps each checkmark separate from its row. The three rows share the same center as the smaller design."
     }
   }
 }
