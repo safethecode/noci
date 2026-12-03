@@ -1,19 +1,19 @@
 {
   "name": "microscope",
   "category": "health",
-  "description": "A microscope or laboratory analysis.",
+  "description": "A microscope with a tilted tube, supporting arm and sample stage.",
   "tags": ["microscope", "laboratory", "science"],
   "directional": false,
-  "useCase": "A microscope or laboratory analysis.",
+  "useCase": "Identify microscopy, laboratory equipment or sample inspection.",
   "misuse": "Pair this symbol with a clear label when its meaning depends on context.",
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Shorter tube and lower base leave clear gaps on both sides of the stage."
+      "reason": "The tube and stage join the supporting arm while the working space stays open."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The curved support ends tangentially on the flat base without extending below it."
+      "reason": "The curved arm supports the tube and stage and meets the flat base tangentially."
     }
   }
 }
