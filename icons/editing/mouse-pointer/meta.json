@@ -8,12 +8,12 @@
   "misuse": "Pair this symbol with a clear label when its meaning depends on context.",
   "optical": {
     "16": {
-      "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "offset": [0.25, 0],
+      "reason": "A small rightward shift balances the rounded arrowhead and short stem."
     },
     "24": {
-      "offset": [0, 0],
-      "reason": "Expanded clearances inside the 18 × 18 drawing frame."
+      "offset": [0.375, 0],
+      "reason": "A small rightward shift balances the rounded arrowhead and short stem."
     }
   }
 }
