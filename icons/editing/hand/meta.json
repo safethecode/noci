@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The fingertips and thumb use smooth tangent curves; the finger lengths and palm remain distinct."
+      "reason": "Longer fingers and a tapered wrist balance the open hand. The rounded thumb flows into the palm."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The fingertips and thumb use smooth tangent curves; the finger lengths and palm remain distinct."
+      "reason": "Distinct finger lengths and a tapered wrist balance the open hand. The thumb and palm meet with smooth curves."
     }
   }
 }
