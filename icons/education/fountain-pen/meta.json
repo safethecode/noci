@@ -1,19 +1,19 @@
 {
   "name": "fountain-pen",
   "category": "education",
-  "description": "A fountain pen with a long barrel and a broad pointed nib.",
+  "description": "A fountain pen nib with a separate collar, a round vent and a central slit.",
   "tags": ["nib", "writing", "stationery"],
   "directional": false,
-  "useCase": "Identify fountain pens or ink drawing nibs.",
+  "useCase": "Identify fountain pens or handwriting tools.",
   "misuse": "Use a visible label when a tool identifies a product or a specific art material.",
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "A full open barrel joins the broad nib without a cramped internal slit."
+      "reason": "An open gap separates the collar from the nib. The solid vent and central slit remain clear at text size."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The complete barrel and broad nib keep clear space around the full nib slit."
+      "reason": "The collar is centered above the nib with a clear gap. The curved shoulders taper to a long writing point."
     }
   }
 }
