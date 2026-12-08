@@ -1,0 +1,19 @@
+{
+  "name": "hand-pointer",
+  "category": "editing",
+  "description": "A pointing hand with a raised index finger, a diagonal thumb and three shorter fingers.",
+  "tags": ["hand", "pointer", "select"],
+  "directional": false,
+  "useCase": "Identify the pointer tool for selecting objects on a canvas.",
+  "misuse": "Give the tool a visible label when users need to distinguish selection from panning.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The smaller hand keeps wider finger spacing so the three dividers stay visible. The diagonal thumb opens into a rounded palm."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "Narrow finger columns give the hand a tall profile. Three straight dividers reach into the palm, with the little fingertip below the middle and ring fingertips."
+    }
+  }
+}
