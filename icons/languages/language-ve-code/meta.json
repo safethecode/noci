@@ -1,0 +1,21 @@
+{
+  "name": "language-ve-code",
+  "category": "languages",
+  "description": "The VE language code for Venda.",
+  "tags": ["ve", "Tshivenḓa", "벤다어"],
+  "directional": false,
+  "languageCode": "ve",
+  "useCase": "Identify Venda in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The VE pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The VE pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Venda code"
+}
