@@ -1,0 +1,21 @@
+{
+  "name": "language-cu-code",
+  "category": "languages",
+  "description": "The CU language code for Church Slavic.",
+  "tags": ["cu", "церковнослове́нскїй", "교회 슬라브어"],
+  "directional": false,
+  "languageCode": "cu",
+  "useCase": "Identify Church Slavic in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The CU pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The CU pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Church Slavic code"
+}
