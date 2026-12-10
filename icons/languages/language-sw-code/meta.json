@@ -1,0 +1,21 @@
+{
+  "name": "language-sw-code",
+  "category": "languages",
+  "description": "The SW language code for Swahili.",
+  "tags": ["sw", "Kiswahili", "스와힐리어"],
+  "directional": false,
+  "languageCode": "sw",
+  "useCase": "Identify Swahili in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The SW pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The SW pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Swahili code"
+}
