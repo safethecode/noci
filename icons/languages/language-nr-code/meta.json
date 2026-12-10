@@ -1,0 +1,21 @@
+{
+  "name": "language-nr-code",
+  "category": "languages",
+  "description": "The NR language code for South Ndebele.",
+  "tags": ["nr", "isiNdebele", "남부 은데벨레어"],
+  "directional": false,
+  "languageCode": "nr",
+  "useCase": "Identify South Ndebele in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The NR pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The NR pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "South Ndebele code"
+}
