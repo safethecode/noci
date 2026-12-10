@@ -1,0 +1,21 @@
+{
+  "name": "language-nd-code",
+  "category": "languages",
+  "description": "The ND language code for North Ndebele.",
+  "tags": ["nd", "isiNdebele", "북부 은데벨레어"],
+  "directional": false,
+  "languageCode": "nd",
+  "useCase": "Identify North Ndebele in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The ND pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The ND pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "North Ndebele code"
+}
