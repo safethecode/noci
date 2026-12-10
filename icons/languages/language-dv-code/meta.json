@@ -1,0 +1,21 @@
+{
+  "name": "language-dv-code",
+  "category": "languages",
+  "description": "The DV language code for Divehi.",
+  "tags": ["dv", "ދިވެހިބަސް", "디베히어"],
+  "directional": false,
+  "languageCode": "dv",
+  "useCase": "Identify Divehi in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The DV pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The DV pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Divehi code"
+}
