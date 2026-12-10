@@ -1,0 +1,21 @@
+{
+  "name": "language-vi-code",
+  "category": "languages",
+  "description": "The VI language code for Vietnamese.",
+  "tags": ["vi", "Tiếng Việt", "베트남어"],
+  "directional": false,
+  "languageCode": "vi",
+  "useCase": "Identify Vietnamese in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The VI pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The VI pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Vietnamese code"
+}
