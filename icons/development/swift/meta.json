@@ -1,0 +1,19 @@
+{
+  "name": "swift",
+  "category": "development",
+  "description": "A swift bird with swept wings and a curved tail.",
+  "tags": ["swift", "language", "code"],
+  "directional": false,
+  "useCase": "A language selector, Swift source file or Swift toolchain.",
+  "misuse": "Do not use this language mark for a generic bird or sharing action.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The feather tips spread to keep two open wing notches at text size; the shorter tail tip stays within the continuous bird contour."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The first feather lowers independently to preserve both wing separations; the broad tail opening and shorter tip avoid a dense right-hand bulge."
+    }
+  }
+}
