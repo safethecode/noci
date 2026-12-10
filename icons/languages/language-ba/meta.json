@@ -1,0 +1,22 @@
+{
+  "name": "language-ba",
+  "category": "languages",
+  "description": "The character Ҡ for Bashkir.",
+  "tags": ["ba", "башҡорт", "바슈키르어"],
+  "directional": false,
+  "languageCode": "ba",
+  "nativeCharacter": "Ҡ",
+  "useCase": "Identify Bashkir in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ҡ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ҡ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Bashkir"
+}
