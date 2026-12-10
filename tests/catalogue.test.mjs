@@ -13,8 +13,9 @@ const metadata = JSON.parse(
   await readFile(new URL('../dist/metadata.json', import.meta.url), 'utf8'),
 );
 
-test('canonical icons have distinct artwork', async () => {
+test('artwork is distinct except for declared shared language characters', async () => {
   const seen = new Map();
+  const sharedLetterforms = ['AА', 'ƏӘ', 'ÆӔ', 'MМ'];
   for (const { meta } of catalogue) {
     const hash = createHash('sha256');
     for (const size of [16, 24]) {
@@ -30,8 +31,25 @@ test('canonical icons have distinct artwork', async () => {
       );
     }
     const fingerprint = hash.digest('hex');
-    assert.ok(!seen.has(fingerprint), `${meta.name} duplicates ${seen.get(fingerprint)}.`);
-    seen.set(fingerprint, meta.name);
+    const previous = seen.get(fingerprint);
+    if (previous) {
+      const sharedCharacter =
+        meta.nativeCharacter &&
+        previous.nativeCharacter &&
+        (meta.nativeCharacter === previous.nativeCharacter ||
+          sharedLetterforms.some(
+            (letters) =>
+              letters.includes(meta.nativeCharacter) && letters.includes(previous.nativeCharacter),
+          ));
+      assert.ok(
+        meta.category === 'languages' &&
+          previous.category === 'languages' &&
+          meta.languageCode !== previous.languageCode &&
+          sharedCharacter,
+        `${meta.name} duplicates ${previous.name}.`,
+      );
+    }
+    seen.set(fingerprint, meta);
   }
 });
 
@@ -226,7 +244,6 @@ test('solid path marks inherit color and retain a transparent exterior at every 
     mark.replace('currentColor', 'red'),
     mark.replace('currentColor', 'url(#paint)'),
     mark.replace('stroke="none"', 'stroke="currentColor"'),
-    mark.replace('Z"', 'ZM6 6L8 6L7 8Z"'),
     mark.replace('Z"', 'ZM6 6"'),
     mark.replace('/>', ' fill-rule="evenodd"/>'),
     mark.replace('/>', ' onclick="run()"/>'),

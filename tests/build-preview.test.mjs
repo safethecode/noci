@@ -34,12 +34,13 @@ test('a static preview preserves icons and resolves assets under a project path'
   assert.match(metadata.buildVersion, /^[a-f0-9]{16}$/);
   assert.deepEqual(
     metadata.icons,
-    original.icons.map(({ name, category, description, tags, useCase }) => ({
+    original.icons.map(({ name, category, description, tags, useCase, displayName }) => ({
       name,
       category,
       description,
       tags,
       useCase,
+      ...(displayName ? { displayName } : {}),
     })),
   );
   for (const size of [16, 24, 48]) {
