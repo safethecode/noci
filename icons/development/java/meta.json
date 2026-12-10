@@ -1,0 +1,19 @@
+{
+  "name": "java",
+  "category": "development",
+  "description": "The Java programming language.",
+  "tags": ["jvm", "programming", "language"],
+  "directional": false,
+  "useCase": "Identify Java source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible Java label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "Two separated steam curls rise above a narrower open cup; a short open handle arc and saucer retain clear space without trapping a tiny counter."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "Two taller independent steam curves and a narrowed saucer give the mark a vertical presence; the separate open handle arc preserves the open bowl."
+    }
+  }
+}
