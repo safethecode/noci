@@ -1,0 +1,21 @@
+{
+  "name": "language-pa-code",
+  "category": "languages",
+  "description": "The PA language code for Punjabi.",
+  "tags": ["pa", "ਪੰਜਾਬੀ", "펀자브어"],
+  "directional": false,
+  "languageCode": "pa",
+  "useCase": "Identify Punjabi in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The PA pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The PA pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Punjabi code"
+}
