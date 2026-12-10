@@ -1,0 +1,21 @@
+{
+  "name": "language-sg-code",
+  "category": "languages",
+  "description": "The SG language code for Sango.",
+  "tags": ["sg", "Sängö", "산고어"],
+  "directional": false,
+  "languageCode": "sg",
+  "useCase": "Identify Sango in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The SG pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The SG pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Sango code"
+}
