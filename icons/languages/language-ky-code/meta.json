@@ -1,0 +1,21 @@
+{
+  "name": "language-ky-code",
+  "category": "languages",
+  "description": "The KY language code for Kyrgyz.",
+  "tags": ["ky", "кыргызча", "키르기스어"],
+  "directional": false,
+  "languageCode": "ky",
+  "useCase": "Identify Kyrgyz in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The KY pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The KY pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Kyrgyz code"
+}
