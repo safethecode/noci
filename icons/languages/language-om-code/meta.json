@@ -1,0 +1,21 @@
+{
+  "name": "language-om-code",
+  "category": "languages",
+  "description": "The OM language code for Oromo.",
+  "tags": ["om", "Oromoo", "오로모어"],
+  "directional": false,
+  "languageCode": "om",
+  "useCase": "Identify Oromo in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The OM pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The OM pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Oromo code"
+}
