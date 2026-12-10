@@ -1,0 +1,19 @@
+{
+  "name": "dart",
+  "category": "development",
+  "description": "A folded angular mark for Dart.",
+  "tags": ["dart", "language", "code"],
+  "directional": false,
+  "useCase": "A language selector, Dart source file or Dart SDK.",
+  "misuse": "Do not use this language mark as a send or navigation action.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "A single diagonal joins the two square steps; removing short internal seams keeps the folded faces open at text size."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The single diagonal meets the outline at the upper-left fold and lower-right step; broad faces keep the mark clear."
+    }
+  }
+}
