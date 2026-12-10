@@ -1,0 +1,22 @@
+{
+  "name": "language-se",
+  "category": "languages",
+  "description": "The character Đ for Northern Sami.",
+  "tags": ["se", "davvisámegiella", "북부 사미어"],
+  "directional": false,
+  "languageCode": "se",
+  "nativeCharacter": "Đ",
+  "useCase": "Identify Northern Sami in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Đ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Đ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Northern Sami"
+}
