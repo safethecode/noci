@@ -1,0 +1,21 @@
+{
+  "name": "language-ja-code",
+  "category": "languages",
+  "description": "The JA language code for Japanese.",
+  "tags": ["ja", "日本語", "일본어"],
+  "directional": false,
+  "languageCode": "ja",
+  "useCase": "Identify Japanese in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The JA pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The JA pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Japanese code"
+}
