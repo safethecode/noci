@@ -1,0 +1,21 @@
+{
+  "name": "language-ku-code",
+  "category": "languages",
+  "description": "The KU language code for Kurdish.",
+  "tags": ["ku", "kurdî (kurmancî)", "쿠르드어"],
+  "directional": false,
+  "languageCode": "ku",
+  "useCase": "Identify Kurdish in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The KU pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The KU pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Kurdish code"
+}
