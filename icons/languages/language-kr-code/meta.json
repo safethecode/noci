@@ -1,0 +1,21 @@
+{
+  "name": "language-kr-code",
+  "category": "languages",
+  "description": "The KR language code for Kanuri.",
+  "tags": ["kr", "kanuri", "칸누리어"],
+  "directional": false,
+  "languageCode": "kr",
+  "useCase": "Identify Kanuri in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The KR pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The KR pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Kanuri code"
+}
