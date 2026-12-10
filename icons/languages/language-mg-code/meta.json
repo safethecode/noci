@@ -1,0 +1,21 @@
+{
+  "name": "language-mg-code",
+  "category": "languages",
+  "description": "The MG language code for Malagasy.",
+  "tags": ["mg", "Malagasy", "말라가시어"],
+  "directional": false,
+  "languageCode": "mg",
+  "useCase": "Identify Malagasy in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The MG pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The MG pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Malagasy code"
+}
