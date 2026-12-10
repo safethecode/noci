@@ -1,0 +1,22 @@
+{
+  "name": "language-sd",
+  "category": "languages",
+  "description": "The character س for Sindhi.",
+  "tags": ["sd", "سنڌي", "신디어"],
+  "directional": false,
+  "languageCode": "sd",
+  "nativeCharacter": "س",
+  "useCase": "Identify Sindhi in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete س character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The س character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Sindhi"
+}
