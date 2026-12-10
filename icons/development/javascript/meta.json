@@ -1,0 +1,19 @@
+{
+  "name": "javascript",
+  "category": "development",
+  "description": "The JavaScript programming language.",
+  "tags": ["js", "programming", "language"],
+  "directional": false,
+  "useCase": "Identify JavaScript source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible JavaScript label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The unframed J and S are independently drawn closed outlines; open spacing preserves the J hook and both S turns beside text."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The taller letter outlines use lighter internal transitions than an enlarged text master; omitting the square keeps their natural proportions."
+    }
+  }
+}
