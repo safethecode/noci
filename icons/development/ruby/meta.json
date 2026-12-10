@@ -1,0 +1,19 @@
+{
+  "name": "ruby",
+  "category": "development",
+  "description": "The Ruby programming language.",
+  "tags": ["ruby", "programming", "language"],
+  "directional": false,
+  "useCase": "Identify Ruby source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible Ruby label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The clipped, rounded upper-left gem silhouette retains Ruby’s diagonal facet direction; four joined facet segments leave broad white faces."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The separately drawn gem opens the diagonal facets and preserves the asymmetric top cut; every facet ends on the outer contour."
+    }
+  }
+}
