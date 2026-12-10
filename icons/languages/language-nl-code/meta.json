@@ -1,0 +1,21 @@
+{
+  "name": "language-nl-code",
+  "category": "languages",
+  "description": "The NL language code for Dutch.",
+  "tags": ["nl", "Nederlands", "네덜란드어"],
+  "directional": false,
+  "languageCode": "nl",
+  "useCase": "Identify Dutch in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The NL pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The NL pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Dutch code"
+}
