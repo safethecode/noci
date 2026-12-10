@@ -1,0 +1,22 @@
+{
+  "name": "language-eo",
+  "category": "languages",
+  "description": "The character Ĉ for Esperanto.",
+  "tags": ["eo", "Esperanto", "에스페란토어"],
+  "directional": false,
+  "languageCode": "eo",
+  "nativeCharacter": "Ĉ",
+  "useCase": "Identify Esperanto in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ĉ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ĉ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Esperanto"
+}
