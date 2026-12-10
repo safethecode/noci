@@ -1,0 +1,21 @@
+{
+  "name": "language-ug-code",
+  "category": "languages",
+  "description": "The UG language code for Uyghur.",
+  "tags": ["ug", "ئۇيغۇرچە", "위구르어"],
+  "directional": false,
+  "languageCode": "ug",
+  "useCase": "Identify Uyghur in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The UG pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The UG pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Uyghur code"
+}
