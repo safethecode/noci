@@ -1,0 +1,19 @@
+{
+  "name": "c-sharp",
+  "category": "development",
+  "description": "The C# programming language.",
+  "tags": ["csharp", "dotnet", "language"],
+  "directional": false,
+  "useCase": "Identify C# source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible C# label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The unframed C matches C++; slanted hash stems and two full crossbars keep the sharp sign distinct from the paired plus signs."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The C curve matches C++ while the larger slanted hash opens its central counter; both parts share the horizontal letter midline."
+    }
+  }
+}
