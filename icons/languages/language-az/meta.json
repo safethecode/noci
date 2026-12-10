@@ -1,0 +1,22 @@
+{
+  "name": "language-az",
+  "category": "languages",
+  "description": "The character Ə for Azerbaijani.",
+  "tags": ["az", "azərbaycan", "아제르바이잔어"],
+  "directional": false,
+  "languageCode": "az",
+  "nativeCharacter": "Ə",
+  "useCase": "Identify Azerbaijani in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ə character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ə character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Azerbaijani"
+}
