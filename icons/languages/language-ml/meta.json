@@ -1,0 +1,22 @@
+{
+  "name": "language-ml",
+  "category": "languages",
+  "description": "The character മ for Malayalam.",
+  "tags": ["ml", "മലയാളം", "말라얄람어"],
+  "directional": false,
+  "languageCode": "ml",
+  "nativeCharacter": "മ",
+  "useCase": "Identify Malayalam in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete മ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The മ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Malayalam"
+}
