@@ -1,0 +1,19 @@
+{
+  "name": "scala",
+  "category": "development",
+  "description": "Three curved, diagonally stacked ribbons for Scala.",
+  "tags": ["scala", "language", "code"],
+  "directional": false,
+  "useCase": "A language selector, Scala source file or Scala build.",
+  "misuse": "Do not use this language mark as a menu or text alignment action.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The current three ribbons curve downward to the right and step left in the lower rows; open strokes keep their count clear at text size."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "Three matching downward curves step diagonally across the drawing frame, preserving the current ribbon silhouette and generous vertical spaces."
+    }
+  }
+}
