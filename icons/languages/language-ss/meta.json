@@ -1,0 +1,22 @@
+{
+  "name": "language-ss",
+  "category": "languages",
+  "description": "The character S for Swati.",
+  "tags": ["ss", "siSwati", "시스와티어"],
+  "directional": false,
+  "languageCode": "ss",
+  "nativeCharacter": "S",
+  "useCase": "Identify Swati in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete S character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The S character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Swati"
+}
