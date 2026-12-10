@@ -1,0 +1,21 @@
+{
+  "name": "language-mt-code",
+  "category": "languages",
+  "description": "The MT language code for Maltese.",
+  "tags": ["mt", "Malti", "몰타어"],
+  "directional": false,
+  "languageCode": "mt",
+  "useCase": "Identify Maltese in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The MT pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The MT pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Maltese code"
+}
