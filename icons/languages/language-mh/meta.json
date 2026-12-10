@@ -1,0 +1,22 @@
+{
+  "name": "language-mh",
+  "category": "languages",
+  "description": "The character Ṃ for Marshallese.",
+  "tags": ["mh", "kajin Ṃajeḷ", "마셜어"],
+  "directional": false,
+  "languageCode": "mh",
+  "nativeCharacter": "Ṃ",
+  "useCase": "Identify Marshallese in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ṃ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ṃ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Marshallese"
+}
