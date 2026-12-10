@@ -1,0 +1,21 @@
+{
+  "name": "language-lg-code",
+  "category": "languages",
+  "description": "The LG language code for Ganda.",
+  "tags": ["lg", "Luganda", "간다어"],
+  "directional": false,
+  "languageCode": "lg",
+  "useCase": "Identify Ganda in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The LG pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The LG pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Ganda code"
+}
