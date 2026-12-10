@@ -1,0 +1,21 @@
+{
+  "name": "language-ig-code",
+  "category": "languages",
+  "description": "The IG language code for Igbo.",
+  "tags": ["ig", "Asụsụ Igbo", "이그보어"],
+  "directional": false,
+  "languageCode": "ig",
+  "useCase": "Identify Igbo in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The IG pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The IG pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Igbo code"
+}
