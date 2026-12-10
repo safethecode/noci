@@ -1,0 +1,21 @@
+{
+  "name": "language-am-code",
+  "category": "languages",
+  "description": "The AM language code for Amharic.",
+  "tags": ["am", "አማርኛ", "암하라어"],
+  "directional": false,
+  "languageCode": "am",
+  "useCase": "Identify Amharic in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The AM pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The AM pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Amharic code"
+}
