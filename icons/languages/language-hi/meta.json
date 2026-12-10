@@ -1,0 +1,22 @@
+{
+  "name": "language-hi",
+  "category": "languages",
+  "description": "The character ह for Hindi.",
+  "tags": ["hi", "हिन्दी", "힌디어"],
+  "directional": false,
+  "languageCode": "hi",
+  "nativeCharacter": "ह",
+  "useCase": "Identify Hindi in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete ह character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The ह character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Hindi"
+}
