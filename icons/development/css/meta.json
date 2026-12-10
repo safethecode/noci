@@ -1,0 +1,19 @@
+{
+  "name": "css",
+  "category": "development",
+  "description": "The CSS lettermark.",
+  "tags": ["css", "language", "stylesheet"],
+  "directional": false,
+  "useCase": "A CSS file, stylesheet language selector or CSS technology list.",
+  "misuse": "Do not use this technology mark as a general appearance or theme control.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The current CSS letters use closed filled outlines without a tile; open C and S shapes remain separated by one pixel."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The three condensed letters have wider open curves and equal inter-letter space; omitting the tile keeps the whole word readable."
+    }
+  }
+}
