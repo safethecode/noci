@@ -1,0 +1,21 @@
+{
+  "name": "language-pl-code",
+  "category": "languages",
+  "description": "The PL language code for Polish.",
+  "tags": ["pl", "polski", "폴란드어"],
+  "directional": false,
+  "languageCode": "pl",
+  "useCase": "Identify Polish in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The PL pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The PL pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Polish code"
+}
