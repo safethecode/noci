@@ -1,0 +1,21 @@
+{
+  "name": "language-bo-code",
+  "category": "languages",
+  "description": "The BO language code for Tibetan.",
+  "tags": ["bo", "བོད་སྐད་", "티베트어"],
+  "directional": false,
+  "languageCode": "bo",
+  "useCase": "Identify Tibetan in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The BO pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The BO pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Tibetan code"
+}

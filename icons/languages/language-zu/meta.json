@@ -1,0 +1,22 @@
+{
+  "name": "language-zu",
+  "category": "languages",
+  "description": "The character Z for Zulu.",
+  "tags": ["zu", "isiZulu", "줄루어"],
+  "directional": false,
+  "languageCode": "zu",
+  "nativeCharacter": "Z",
+  "useCase": "Identify Zulu in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Z character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Z character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Zulu"
+}

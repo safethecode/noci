@@ -1,0 +1,21 @@
+{
+  "name": "language-ps-code",
+  "category": "languages",
+  "description": "The PS language code for Pashto.",
+  "tags": ["ps", "پښتو", "파슈토어"],
+  "directional": false,
+  "languageCode": "ps",
+  "useCase": "Identify Pashto in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The PS pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The PS pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Pashto code"
+}

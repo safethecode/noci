@@ -1,0 +1,21 @@
+{
+  "name": "language-eo-code",
+  "category": "languages",
+  "description": "The EO language code for Esperanto.",
+  "tags": ["eo", "Esperanto", "에스페란토어"],
+  "directional": false,
+  "languageCode": "eo",
+  "useCase": "Identify Esperanto in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The EO pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The EO pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Esperanto code"
+}

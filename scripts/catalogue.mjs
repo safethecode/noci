@@ -23,6 +23,7 @@ export const categories = [
   'commerce',
   'charts',
   'development',
+  'languages',
   'maps',
   'transport',
   'buildings',
@@ -137,24 +138,31 @@ export function parseMaster(svg, size) {
       const path = svgpath(attrs.d);
       assert(!path.err, `Invalid path: ${path.err}`);
       path.abs();
+      const filled = attrs.fill === 'currentColor';
       if (attrs.fill || attrs.stroke) {
-        const commands = path.segments.map((segment) => segment[0]);
-        assert(
-          commands.filter((command) => command === 'M').length === 1 &&
-            commands.filter((command) => command === 'Z').length === 1 &&
-            commands.at(-1) === 'Z',
-          'A solid mark must be one explicitly closed path.',
-        );
+        let open = false;
+        for (const [command] of path.segments) {
+          if (command === 'M') {
+            assert(!open, 'Every filled contour must be explicitly closed.');
+            open = true;
+          } else if (command === 'Z') {
+            assert(open, 'A filled contour must start with a move point.');
+            open = false;
+          } else {
+            assert(open, 'A filled contour must start with a move point.');
+          }
+        }
+        assert(!open, 'Every filled contour must be explicitly closed.');
       }
       path.iterate((segment, _index, x, y) => {
         assert(segment.slice(1).every(Number.isFinite), 'Path coordinates must be finite.');
-        if (['M', 'L', 'H', 'V'].includes(segment[0])) {
+        if (!filled && ['M', 'L', 'H', 'V'].includes(segment[0])) {
           assert(segment.slice(1).every(onGrid), gridMessage);
         }
-        if (segment[0] === 'H') {
+        if (!filled && segment[0] === 'H') {
           assert(onGrid(y), gridMessage);
         }
-        if (segment[0] === 'V') {
+        if (!filled && segment[0] === 'V') {
           assert(onGrid(x), gridMessage);
         }
       });
@@ -290,6 +298,46 @@ export async function readCatalogue(root = new URL('../icons/', import.meta.url)
       );
       assert(meta.category === entry.name, `Wrong category for ${meta.name}.`);
       assert(typeof meta.directional === 'boolean', 'Explicit directional policy required.');
+      if (meta.displayName != null) {
+        assert(
+          typeof meta.displayName === 'string' && meta.displayName.trim(),
+          `${meta.name}: display name must be a nonempty string.`,
+        );
+      }
+      if (meta.category === 'languages') {
+        assert(
+          typeof meta.languageCode === 'string' &&
+            /^[a-z]{2}$/.test(meta.languageCode) &&
+            [`language-${meta.languageCode}`, `language-${meta.languageCode}-code`].includes(
+              meta.name,
+            ),
+          `${meta.name}: use a two-letter language identifier.`,
+        );
+        assert(meta.directional === false, 'Language characters must not mirror in RTL.');
+        if (meta.name.endsWith('-code')) {
+          assert(
+            meta.nativeCharacter == null,
+            'A code variant must not declare a native character.',
+          );
+        } else {
+          assert(
+            typeof meta.nativeCharacter === 'string' &&
+              meta.nativeCharacter === meta.nativeCharacter.normalize('NFC') &&
+              /\p{Letter}/u.test(meta.nativeCharacter) &&
+              [
+                ...new Intl.Segmenter('und', { granularity: 'grapheme' }).segment(
+                  meta.nativeCharacter,
+                ),
+              ].length === 1,
+            `${meta.name}: declare one complete NFC language character.`,
+          );
+        }
+      } else {
+        assert(
+          meta.languageCode == null && meta.nativeCharacter == null,
+          'Language identifiers and characters belong to the languages category.',
+        );
+      }
       assert(
         Array.isArray(meta.tags) &&
           meta.tags.length > 0 &&

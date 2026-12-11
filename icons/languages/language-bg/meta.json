@@ -1,0 +1,22 @@
+{
+  "name": "language-bg",
+  "category": "languages",
+  "description": "The character Ъ for Bulgarian.",
+  "tags": ["bg", "български", "불가리아어"],
+  "directional": false,
+  "languageCode": "bg",
+  "nativeCharacter": "Ъ",
+  "useCase": "Identify Bulgarian in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ъ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ъ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Bulgarian"
+}

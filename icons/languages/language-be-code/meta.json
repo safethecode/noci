@@ -1,0 +1,21 @@
+{
+  "name": "language-be-code",
+  "category": "languages",
+  "description": "The BE language code for Belarusian.",
+  "tags": ["be", "беларуская", "벨라루스어"],
+  "directional": false,
+  "languageCode": "be",
+  "useCase": "Identify Belarusian in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The BE pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The BE pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Belarusian code"
+}

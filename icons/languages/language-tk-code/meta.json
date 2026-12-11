@@ -1,0 +1,21 @@
+{
+  "name": "language-tk-code",
+  "category": "languages",
+  "description": "The TK language code for Turkmen.",
+  "tags": ["tk", "türkmen dili", "투르크멘어"],
+  "directional": false,
+  "languageCode": "tk",
+  "useCase": "Identify Turkmen in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The TK pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The TK pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Turkmen code"
+}

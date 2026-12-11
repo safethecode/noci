@@ -1,0 +1,22 @@
+{
+  "name": "language-pa",
+  "category": "languages",
+  "description": "The character ਪ for Punjabi.",
+  "tags": ["pa", "ਪੰਜਾਬੀ", "펀자브어"],
+  "directional": false,
+  "languageCode": "pa",
+  "nativeCharacter": "ਪ",
+  "useCase": "Identify Punjabi in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete ਪ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The ਪ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Punjabi"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "language-ho-code",
+  "category": "languages",
+  "description": "The HO language code for Hiri Motu.",
+  "tags": ["ho", "Hiri Motu", "히리 모투어"],
+  "directional": false,
+  "languageCode": "ho",
+  "useCase": "Identify Hiri Motu in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The HO pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The HO pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Hiri Motu code"
+}

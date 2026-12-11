@@ -1,0 +1,21 @@
+{
+  "name": "language-sk-code",
+  "category": "languages",
+  "description": "The SK language code for Slovak.",
+  "tags": ["sk", "slovenčina", "슬로바키아어"],
+  "directional": false,
+  "languageCode": "sk",
+  "useCase": "Identify Slovak in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The SK pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The SK pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Slovak code"
+}

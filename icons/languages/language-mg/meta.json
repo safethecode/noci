@@ -1,0 +1,22 @@
+{
+  "name": "language-mg",
+  "category": "languages",
+  "description": "The character M for Malagasy.",
+  "tags": ["mg", "Malagasy", "말라가시어"],
+  "directional": false,
+  "languageCode": "mg",
+  "nativeCharacter": "M",
+  "useCase": "Identify Malagasy in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete M character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The M character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Malagasy"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "language-cv",
+  "category": "languages",
+  "description": "The character Ӑ for Chuvash.",
+  "tags": ["cv", "чӑваш чӗлхи", "추바시어"],
+  "directional": false,
+  "languageCode": "cv",
+  "nativeCharacter": "Ӑ",
+  "useCase": "Identify Chuvash in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ӑ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ӑ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Chuvash"
+}

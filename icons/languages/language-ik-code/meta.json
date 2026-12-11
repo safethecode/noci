@@ -1,0 +1,21 @@
+{
+  "name": "language-ik-code",
+  "category": "languages",
+  "description": "The IK language code for Inupiaq.",
+  "tags": ["ik", "Iñupiatun", "이누피아크어"],
+  "directional": false,
+  "languageCode": "ik",
+  "useCase": "Identify Inupiaq in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The IK pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The IK pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Inupiaq code"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "language-ki-code",
+  "category": "languages",
+  "description": "The KI language code for Kikuyu.",
+  "tags": ["ki", "Gĩgĩkũyũ", "키쿠유어"],
+  "directional": false,
+  "languageCode": "ki",
+  "useCase": "Identify Kikuyu in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The KI pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The KI pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Kikuyu code"
+}

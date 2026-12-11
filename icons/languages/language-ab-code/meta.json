@@ -1,0 +1,21 @@
+{
+  "name": "language-ab-code",
+  "category": "languages",
+  "description": "The AB language code for Abkhazian.",
+  "tags": ["ab", "Аԥсшәа", "압카즈어"],
+  "directional": false,
+  "languageCode": "ab",
+  "useCase": "Identify Abkhazian in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The AB pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The AB pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Abkhazian code"
+}

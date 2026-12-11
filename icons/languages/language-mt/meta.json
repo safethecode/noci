@@ -1,0 +1,22 @@
+{
+  "name": "language-mt",
+  "category": "languages",
+  "description": "The character Ħ for Maltese.",
+  "tags": ["mt", "Malti", "몰타어"],
+  "directional": false,
+  "languageCode": "mt",
+  "nativeCharacter": "Ħ",
+  "useCase": "Identify Maltese in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ħ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ħ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Maltese"
+}

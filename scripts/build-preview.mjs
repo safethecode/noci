@@ -22,12 +22,13 @@ export async function buildPreview({
   const metadata = {
     version: source.version,
     count: source.icons.length,
-    icons: source.icons.map(({ name, category, description, tags, useCase }) => ({
+    icons: source.icons.map(({ name, category, description, tags, useCase, displayName }) => ({
       name,
       category,
       description,
       tags,
       useCase,
+      ...(displayName ? { displayName } : {}),
     })),
   };
   const sprites = await Promise.all(

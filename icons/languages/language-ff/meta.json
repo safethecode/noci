@@ -1,0 +1,22 @@
+{
+  "name": "language-ff",
+  "category": "languages",
+  "description": "The character Ɓ for Fula.",
+  "tags": ["ff", "Pulaar", "풀라어"],
+  "directional": false,
+  "languageCode": "ff",
+  "nativeCharacter": "Ɓ",
+  "useCase": "Identify Fula in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ɓ character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ɓ character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Fula"
+}

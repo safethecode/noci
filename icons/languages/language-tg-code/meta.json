@@ -1,0 +1,21 @@
+{
+  "name": "language-tg-code",
+  "category": "languages",
+  "description": "The TG language code for Tajik.",
+  "tags": ["tg", "тоҷикӣ", "타지크어"],
+  "directional": false,
+  "languageCode": "tg",
+  "useCase": "Identify Tajik in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The TG pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The TG pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Tajik code"
+}

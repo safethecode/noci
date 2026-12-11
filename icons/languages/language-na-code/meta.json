@@ -1,0 +1,21 @@
+{
+  "name": "language-na-code",
+  "category": "languages",
+  "description": "The NA language code for Nauru.",
+  "tags": ["na", "Dorerin Naoero", "나우루어"],
+  "directional": false,
+  "languageCode": "na",
+  "useCase": "Identify Nauru in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The NA pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The NA pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Nauru code"
+}

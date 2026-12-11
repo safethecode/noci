@@ -20,6 +20,7 @@ const categoryNames = {
   commerce: 'Shopping',
   charts: 'Charts',
   development: 'Development',
+  languages: 'Languages',
   maps: 'Maps & wayfinding',
   transport: 'Transport',
   buildings: 'Buildings',
@@ -59,6 +60,7 @@ const koreanCategories = {
   commerce: '쇼핑',
   charts: '차트',
   development: '개발 설정',
+  languages: '언어 번역 국제어',
   maps: '지도 길찾기',
   transport: '교통',
   buildings: '건물',
@@ -79,6 +81,13 @@ const koreanCategories = {
   games: '게임 놀이',
 };
 const acronyms = {
+  javascript: 'JavaScript',
+  typescript: 'TypeScript',
+  html: 'HTML',
+  css: 'CSS',
+  php: 'PHP',
+  'c-plus-plus': 'C++',
+  'c-sharp': 'C#',
   cpu: 'CPU',
   cctv: 'CCTV',
   dna: 'DNA',
@@ -114,6 +123,12 @@ let exportRequest = 0;
 let searchFrame;
 
 function labelFor(icon) {
+  if (icon.displayName) {
+    return icon.displayName;
+  }
+  if (acronyms[icon.name]) {
+    return acronyms[icon.name];
+  }
   return icon.name
     .split('-')
     .map(
@@ -213,7 +228,7 @@ function actionButton(icon, action, label) {
   button.className = 'icon-text';
   button.type = 'button';
   button.dataset.action = action;
-  button.setAttribute('aria-label', `${label} ${icon.name} SVG`);
+  button.setAttribute('aria-label', `${label} ${labelFor(icon)} SVG`);
   button.title = `${label} SVG`;
   button.append(uiIcon(action === 'copy' ? 'copy' : 'download'));
   const text = document.createElement('span');
@@ -231,7 +246,8 @@ function tileFor(icon) {
   open.className = 'tile-open';
   open.type = 'button';
   open.dataset.action = 'preview';
-  open.setAttribute('aria-label', `Preview ${icon.name}`);
+  const sample = $('sample').value.trim();
+  open.setAttribute('aria-label', `Preview ${labelFor(icon)}${sample ? `: ${sample}` : ''}`);
   open.setAttribute('aria-haspopup', 'dialog');
   const info = document.createElement('span');
   info.className = 'icon-info';
@@ -388,7 +404,7 @@ function showDetail(icon, trigger) {
   if (!$('detail').open) {
     detailTrigger = trigger;
   }
-  $('detail-name').textContent = icon.name;
+  $('detail-name').textContent = labelFor(icon);
   $('detail-category').textContent = categoryNames[icon.category] ?? icon.category;
   $('detail-description').textContent = icon.description;
   $('detail-hero').replaceChildren(artboard(icon.name, 96, 48));

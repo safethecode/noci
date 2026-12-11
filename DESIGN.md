@@ -30,7 +30,7 @@ Use round caps and joins, restrained rounded corners, no gradients, shadows or b
 colors. Prefer one clear silhouette and no more than six simple primitives. Keep the
 main silhouette outlined. Dots and small, simple marks such as playback triangles may
 be solid when an outline would close the interior at 16px. A solid mark uses a circle
-or one explicitly closed path, `fill="currentColor"` and `stroke="none"`. It follows
+or an explicitly closed path, `fill="currentColor"` and `stroke="none"`. It follows
 the same spacing and optical review rules as an outlined mark. All paint follows
 `currentColor`.
 
@@ -43,6 +43,18 @@ Typographic service marks keep their recognizable letters and distinguishing mar
 together. Use closed filled outlines rather than a font dependency. An enclosing
 frame may be omitted when it would crowd these details at the smaller optical size;
 keep the complete mark centered in the same square drawing frame.
+
+Language characters use filled vector outlines, with no font required at runtime.
+A character may contain several closed contours for its counters and separate parts.
+Every contour must close explicitly; opposite winding preserves transparent counters.
+Filled lettering uses contour coordinates rather than stroked centerlines, so preserve
+its curves and edge precision instead of forcing those contours onto the stroke grid.
+Review both optical sizes for open counters, balanced weight and natural proportions.
+Use `language-xx` for a native character and `language-xx-code` for its two-letter code.
+Record `languageCode` on both, and `nativeCharacter` on the character variant.
+Some languages share the same letter or letterform. Keep those characters accurate
+and pair them with a visible language name; do not distort them to make unique shapes.
+Language characters and codes never mirror in RTL.
 
 ## Center and weight
 

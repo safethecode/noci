@@ -1,0 +1,22 @@
+{
+  "name": "language-tt",
+  "category": "languages",
+  "description": "The character Ә for Tatar.",
+  "tags": ["tt", "татар", "타타르어"],
+  "directional": false,
+  "languageCode": "tt",
+  "nativeCharacter": "Ә",
+  "useCase": "Identify Tatar in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ә character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ә character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Tatar"
+}

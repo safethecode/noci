@@ -1,0 +1,21 @@
+{
+  "name": "language-rm-code",
+  "category": "languages",
+  "description": "The RM language code for Romansh.",
+  "tags": ["rm", "rumantsch", "로만시어"],
+  "directional": false,
+  "languageCode": "rm",
+  "useCase": "Identify Romansh in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The RM pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The RM pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Romansh code"
+}

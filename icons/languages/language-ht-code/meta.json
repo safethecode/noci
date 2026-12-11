@@ -1,0 +1,21 @@
+{
+  "name": "language-ht-code",
+  "category": "languages",
+  "description": "The HT language code for Haitian Creole.",
+  "tags": ["ht", "Kreyòl Ayisyen", "아이티어"],
+  "directional": false,
+  "languageCode": "ht",
+  "useCase": "Identify Haitian Creole in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The HT pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The HT pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Haitian Creole code"
+}

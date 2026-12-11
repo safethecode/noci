@@ -1,0 +1,21 @@
+{
+  "name": "language-kn-code",
+  "category": "languages",
+  "description": "The KN language code for Kannada.",
+  "tags": ["kn", "ಕನ್ನಡ", "칸나다어"],
+  "directional": false,
+  "languageCode": "kn",
+  "useCase": "Identify Kannada in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The KN pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The KN pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Kannada code"
+}

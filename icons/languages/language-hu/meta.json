@@ -1,0 +1,22 @@
+{
+  "name": "language-hu",
+  "category": "languages",
+  "description": "The character Ő for Hungarian.",
+  "tags": ["hu", "magyar", "헝가리어"],
+  "directional": false,
+  "languageCode": "hu",
+  "nativeCharacter": "Ő",
+  "useCase": "Identify Hungarian in a language menu.",
+  "misuse": "Show the language name beside the character. Other languages may use the same letter.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The complete Ő character is centered by its painted bounds. Its counters and separate parts remain intact."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The Ő character uses a lighter contour at the larger optical size, with its natural proportions preserved."
+    }
+  },
+  "displayName": "Hungarian"
+}

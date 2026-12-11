@@ -1,0 +1,21 @@
+{
+  "name": "language-kl-code",
+  "category": "languages",
+  "description": "The KL language code for Kalaallisut.",
+  "tags": ["kl", "kalaallisut", "그린란드어"],
+  "directional": false,
+  "languageCode": "kl",
+  "useCase": "Identify Kalaallisut in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The KL pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The KL pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Kalaallisut code"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "language-ti-code",
+  "category": "languages",
+  "description": "The TI language code for Tigrinya.",
+  "tags": ["ti", "ትግርኛ", "티그리냐어"],
+  "directional": false,
+  "languageCode": "ti",
+  "useCase": "Identify Tigrinya in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The TI pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The TI pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Tigrinya code"
+}

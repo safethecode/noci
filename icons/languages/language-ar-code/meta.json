@@ -1,0 +1,21 @@
+{
+  "name": "language-ar-code",
+  "category": "languages",
+  "description": "The AR language code for Arabic.",
+  "tags": ["ar", "العربية", "아랍어"],
+  "directional": false,
+  "languageCode": "ar",
+  "useCase": "Identify Arabic in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The AR pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The AR pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Arabic code"
+}

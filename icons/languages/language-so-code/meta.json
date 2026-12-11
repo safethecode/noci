@@ -1,0 +1,21 @@
+{
+  "name": "language-so-code",
+  "category": "languages",
+  "description": "The SO language code for Somali.",
+  "tags": ["so", "Soomaali", "소말리아어"],
+  "directional": false,
+  "languageCode": "so",
+  "useCase": "Identify Somali in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The SO pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The SO pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Somali code"
+}

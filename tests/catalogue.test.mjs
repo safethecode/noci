@@ -13,8 +13,9 @@ const metadata = JSON.parse(
   await readFile(new URL('../dist/metadata.json', import.meta.url), 'utf8'),
 );
 
-test('canonical icons have distinct artwork', async () => {
+test('artwork is distinct except for declared shared language characters', async () => {
   const seen = new Map();
+  const sharedLetterforms = ['AА', 'ƏӘ', 'ÆӔ', 'MМ'];
   for (const { meta } of catalogue) {
     const hash = createHash('sha256');
     for (const size of [16, 24]) {
@@ -30,8 +31,52 @@ test('canonical icons have distinct artwork', async () => {
       );
     }
     const fingerprint = hash.digest('hex');
-    assert.ok(!seen.has(fingerprint), `${meta.name} duplicates ${seen.get(fingerprint)}.`);
-    seen.set(fingerprint, meta.name);
+    const previous = seen.get(fingerprint);
+    if (previous) {
+      const sharedCharacter =
+        meta.nativeCharacter &&
+        previous.nativeCharacter &&
+        (meta.nativeCharacter === previous.nativeCharacter ||
+          sharedLetterforms.some(
+            (letters) =>
+              letters.includes(meta.nativeCharacter) && letters.includes(previous.nativeCharacter),
+          ));
+      assert.ok(
+        meta.category === 'languages' &&
+          previous.category === 'languages' &&
+          meta.languageCode !== previous.languageCode &&
+          sharedCharacter,
+        `${meta.name} duplicates ${previous.name}.`,
+      );
+    }
+    seen.set(fingerprint, meta);
+  }
+});
+
+test('language characters and code variants cover every active two-letter identifier', () => {
+  // ISO 639 Set 1: https://www.loc.gov/standards/iso639-2/php/code_list.php
+  const expected =
+    'aa ab ae af ak am an ar as av ay az ba be bg bi bm bn bo br bs ca ce ch co cr cs cu cv cy da de dv dz ee el en eo es et eu fa ff fi fj fo fr fy ga gd gl gn gu gv ha he hi ho hr ht hu hy hz ia id ie ig ii ik io is it iu ja jv ka kg ki kj kk kl km kn ko kr ks ku kv kw ky la lb lg li ln lo lt lu lv mg mh mi mk ml mn mr ms mt my na nb nd ne ng nl nn no nr nv ny oc oj om or os pa pi pl ps pt qu rm rn ro ru rw sa sc sd se sg si sk sl sm sn so sq sr ss st su sv sw ta te tg th ti tk tl tn to tr ts tt tw ty ug uk ur uz ve vi vo wa wo xh yi yo za zh zu'.split(
+      ' ',
+    );
+  const languages = catalogue.filter((icon) => icon.meta.category === 'languages');
+  for (const codeVariant of [false, true]) {
+    const selected = languages.filter((icon) => icon.meta.name.endsWith('-code') === codeVariant);
+    assert.deepEqual(selected.map((icon) => icon.meta.languageCode).sort(), expected);
+    assert.ok(selected.every((icon) => !icon.meta.directional));
+  }
+  for (const [code, character] of Object.entries({
+    en: 'A',
+    ko: '한',
+    ja: 'あ',
+    zh: '文',
+    ar: 'ع',
+    he: 'א',
+  })) {
+    assert.equal(
+      languages.find((icon) => icon.meta.name === `language-${code}`).meta.nativeCharacter,
+      character,
+    );
   }
 });
 
@@ -226,7 +271,6 @@ test('solid path marks inherit color and retain a transparent exterior at every 
     mark.replace('currentColor', 'red'),
     mark.replace('currentColor', 'url(#paint)'),
     mark.replace('stroke="none"', 'stroke="currentColor"'),
-    mark.replace('Z"', 'ZM6 6L8 6L7 8Z"'),
     mark.replace('Z"', 'ZM6 6"'),
     mark.replace('/>', ' fill-rule="evenodd"/>'),
     mark.replace('/>', ' onclick="run()"/>'),

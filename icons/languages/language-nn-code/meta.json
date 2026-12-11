@@ -1,0 +1,21 @@
+{
+  "name": "language-nn-code",
+  "category": "languages",
+  "description": "The NN language code for Norwegian Nynorsk.",
+  "tags": ["nn", "norsk nynorsk", "노르웨이어(니노르스크)"],
+  "directional": false,
+  "languageCode": "nn",
+  "useCase": "Identify Norwegian Nynorsk in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The NN pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The NN pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Norwegian Nynorsk code"
+}

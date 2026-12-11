@@ -1,0 +1,21 @@
+{
+  "name": "language-ka-code",
+  "category": "languages",
+  "description": "The KA language code for Georgian.",
+  "tags": ["ka", "ქართული", "조지아어"],
+  "directional": false,
+  "languageCode": "ka",
+  "useCase": "Identify Georgian in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The KA pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The KA pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Georgian code"
+}

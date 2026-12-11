@@ -1,0 +1,21 @@
+{
+  "name": "language-my-code",
+  "category": "languages",
+  "description": "The MY language code for Burmese.",
+  "tags": ["my", "မြန်မာ", "버마어"],
+  "directional": false,
+  "languageCode": "my",
+  "useCase": "Identify Burmese in a language menu.",
+  "misuse": "Show the language name beside the code. Language and region are separate choices.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The MY pair has a 1px gap between its painted letters and shares a baseline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The MY pair uses a lighter contour and a 1.5px letter gap in the larger frame."
+    }
+  },
+  "displayName": "Burmese code"
+}
