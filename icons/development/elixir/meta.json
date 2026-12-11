@@ -1,0 +1,19 @@
+{
+  "name": "elixir",
+  "category": "development",
+  "description": "A tapered droplet with an inner curved ribbon.",
+  "tags": ["elixir", "language", "code"],
+  "directional": false,
+  "useCase": "A language selector, Elixir source file or Elixir runtime.",
+  "misuse": "Do not use this language mark for water or a medical treatment.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The asymmetric drop is narrow and tall; a detached inner curve keeps clear space around the folded ribbon."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The pointed tip bends into the right contour and the detached inner ribbon curves through the lower body."
+    }
+  }
+}

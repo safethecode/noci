@@ -1,0 +1,19 @@
+{
+  "name": "kotlin",
+  "category": "development",
+  "description": "An angular K silhouette for Kotlin.",
+  "tags": ["kotlin", "language", "code"],
+  "directional": false,
+  "useCase": "A language selector, Kotlin source file or Kotlin toolchain.",
+  "misuse": "Do not use this language mark as a previous or back arrow.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The full-height left stem and centered diagonal notch form one outlined contour on the 8px axis."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The diagonal notch meets at the artboard center and both outer corners keep equal inset."
+    }
+  }
+}

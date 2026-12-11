@@ -1,0 +1,19 @@
+{
+  "name": "c",
+  "category": "development",
+  "description": "The C programming language.",
+  "tags": ["c", "programming", "language"],
+  "directional": false,
+  "useCase": "Identify C source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible C label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The broad open C follows the standalone lettermark rather than a hexagon; its upper and lower terminals mirror across the horizontal midline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "A separately drawn, broader C maintains the lettermark proportion and matching upper and lower terminals without a crowding frame."
+    }
+  }
+}

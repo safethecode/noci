@@ -1,0 +1,19 @@
+{
+  "name": "go",
+  "category": "development",
+  "description": "The Go programming language.",
+  "tags": ["golang", "programming", "language"],
+  "directional": false,
+  "useCase": "Identify Go source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible Go label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The full G and O keep open native-size interiors; their normal letter proportions take priority over the small motion-line decoration."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The two round letters are redrawn with larger open interiors; an exposed G crossbar distinguishes the left letter from the complete O."
+    }
+  }
+}

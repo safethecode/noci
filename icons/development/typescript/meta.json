@@ -1,0 +1,19 @@
+{
+  "name": "typescript",
+  "category": "development",
+  "description": "The TypeScript programming language.",
+  "tags": ["ts", "programming", "language"],
+  "directional": false,
+  "useCase": "Identify TypeScript source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible TypeScript label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The square is omitted so the T crossbar and S retain full-height letter proportions with a clear gap between them."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The independent filled letter outlines share the JavaScript S and the same cap height; a wider T stem balances the open wordmark."
+    }
+  }
+}

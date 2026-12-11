@@ -1,0 +1,19 @@
+{
+  "name": "lua",
+  "category": "development",
+  "description": "A moon with a small crater and an orbiting moon.",
+  "tags": ["lua", "language", "code"],
+  "directional": false,
+  "useCase": "A language selector, Lua script or Lua runtime.",
+  "misuse": "Do not use this language mark as a night mode control.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The large circle anchors the lower left; the filled orbiting moon and crater stay visible as separate marks."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The two filled lunar details grow with their surrounding space; the main circle retains the lower-left position."
+    }
+  }
+}

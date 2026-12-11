@@ -1,0 +1,19 @@
+{
+  "name": "r",
+  "category": "development",
+  "description": "The letter R beneath an elliptical arc.",
+  "tags": ["r", "language", "code"],
+  "directional": false,
+  "useCase": "A language selector, R script or statistical computing tool.",
+  "misuse": "Do not use this language mark as a registered trademark symbol.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The ellipse stops before the R stem; its open end leaves one pixel of clear space beside the letter."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The ellipse has a broad upper sweep and stops 1.5 pixels before the R stem; the bowl keeps a large native counter."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "php",
+  "category": "development",
+  "description": "The lowercase PHP lettermark.",
+  "tags": ["php", "language", "code"],
+  "directional": false,
+  "useCase": "A language selector, PHP file or PHP runtime.",
+  "misuse": "Do not use this language mark for a general server or database.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The oval is omitted, the p counters are taller and the native stems lean less; the open h arch and rounded foot keep all three letters separate."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The two p bowls share a common lowercase baseline with the h; wide counters and an open arch keep the slanted wordmark readable."
+    }
+  }
+}

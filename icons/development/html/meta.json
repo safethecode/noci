@@ -1,0 +1,19 @@
+{
+  "name": "html",
+  "category": "development",
+  "description": "A shield containing the number five for HTML.",
+  "tags": ["html", "language", "markup"],
+  "directional": false,
+  "useCase": "An HTML file, markup language selector or HTML technology list.",
+  "misuse": "Do not use this technology mark to imply validation or conformance.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The centered five has open ends and a full-width upper bar; the shield tapers to a centered bottom point."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The five expands independently inside the shield, with a longer middle bar and an open lower-left corner."
+    }
+  }
+}

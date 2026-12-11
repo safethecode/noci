@@ -1,0 +1,19 @@
+{
+  "name": "rust",
+  "category": "development",
+  "description": "The Rust programming language.",
+  "tags": ["rust", "programming", "language"],
+  "directional": false,
+  "useCase": "Identify Rust source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible Rust label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The simplified gear surrounds a filled R with a one-and-a-half-pixel bowl opening; two joined letter regions keep the counter clear without a font."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The independent filled R has a larger open bowl and clear lower leg; the six-tooth gear is widened at its diagonal valleys to keep the letter separate."
+    }
+  }
+}

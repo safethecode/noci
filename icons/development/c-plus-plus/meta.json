@@ -1,0 +1,19 @@
+{
+  "name": "c-plus-plus",
+  "category": "development",
+  "description": "The C++ programming language.",
+  "tags": ["cpp", "programming", "language"],
+  "directional": false,
+  "useCase": "Identify C++ source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible C++ label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, -0.5],
+      "reason": "Three-pixel filled plus signs use one-pixel stems on integer edges; a shared half-pixel upward placement aligns the C with their opaque five-pixel crosses at DPR 1."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The independent C opens at both terminals around two larger filled plus outlines with 1.75-pixel stems and a 1.5-pixel gap."
+    }
+  }
+}

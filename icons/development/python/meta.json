@@ -1,0 +1,19 @@
+{
+  "name": "python",
+  "category": "development",
+  "description": "The Python programming language.",
+  "tags": ["python", "programming", "language"],
+  "directional": false,
+  "useCase": "Identify Python source files, documentation, or a language choice.",
+  "misuse": "Pair with a visible Python label when the language needs to be understood by everyone.",
+  "optical": {
+    "16": {
+      "offset": [0, 0],
+      "reason": "The shared S seam joins the outer contour at its two inward shoulders; one-pixel eyes remain separate from the enclosing outline."
+    },
+    "24": {
+      "offset": [0, 0],
+      "reason": "The independent master widens both rounded snake heads and opens the S seam; matching eyes retain half-turn symmetry."
+    }
+  }
+}
