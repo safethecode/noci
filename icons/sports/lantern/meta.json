@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The carrying handle and central lamp remain open and clear inside the complete lantern."
+      "reason": "The curved glass chamber narrows below a capped carrying handle and meets a flared base; a filled flame stays separate inside the glass."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The larger lantern keeps its full handle and central lamp separate from the glass frame."
+      "reason": "A carrying handle, cap, curved glass and broad flared base frame the separate flame as a camping lantern."
     }
   }
 }
