@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The shackle opens beyond the body. The body and keyhole sit left of center to balance the open end."
+      "reason": "The body and clear round-headed keyhole match the closed state; the lifted shackle stays visibly open."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The shackle opens beyond the body. The body and keyhole sit left of center to balance the open end."
+      "reason": "The fixed body and round-headed keyhole match the closed state while the shackle opens above the right side."
     }
   }
 }
