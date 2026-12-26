@@ -9,7 +9,7 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "A compact dial leaves a long contact plunger exposed below its collar; the solid pointer stays clear of the rim."
+      "reason": "The broader solid pointer retains a visible diagonal direction at native size while staying clear of the rim; the collar leaves the contact plunger exposed."
     },
     "24": {
       "offset": [0, 0],
