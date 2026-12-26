@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The open shackle is a semicircle that joins its vertical stem smoothly above the centered lock body."
+      "reason": "The body stays fixed while a circular shackle ends high above its right side, leaving a clear opening."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The rounded shackle meets its vertical stem tangentially and stays inside the drawing frame."
+      "reason": "The fixed body and lifted shackle tip keep the open state distinct without moving the lock."
     }
   }
 }
