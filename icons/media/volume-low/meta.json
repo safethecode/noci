@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The centered speaker retains the family’s 45-degree cone edges; a quarter-pixel outward shift leaves 1px before its single wave."
+      "reason": "One compact speaker keeps the same dimensions and position across output, low, high and mute states. Low retains the inner high-volume wave; high adds the separate outer wave."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The larger centered speaker and single wave retain their 45-degree cone edges and at least 1.5px of space."
+      "reason": "One compact speaker keeps the same dimensions and position across output, low, high and mute states. Low retains the inner high-volume wave; high adds the separate outer wave."
     }
   }
 }
