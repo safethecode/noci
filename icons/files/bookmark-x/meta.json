@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "A complete ribbon and its V-shaped notch surround a clear central mark."
+      "reason": "The ribbon matches the plain bookmark exactly. The x mark stays clear of the sides and lower notch."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The full ribbon outline keeps the central mark clear of its lower notch."
+      "reason": "The ribbon matches the plain bookmark exactly. The x mark stays clear of the sides and lower notch."
     }
   }
 }
