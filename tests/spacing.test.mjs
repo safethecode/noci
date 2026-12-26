@@ -36,6 +36,30 @@ function assertClear(definition, size, boundary, marks) {
   );
 }
 
+test('bookmark variants preserve the same ribbon and keep their marks clear', () => {
+  const variants = [
+    'bookmark-check',
+    'bookmark-minus',
+    'bookmark-plus',
+    'bookmark-search',
+    'bookmark-text',
+    'bookmark-x',
+  ];
+  for (const size of [16, 24]) {
+    const base = icon('bookmark').sizes[size];
+    for (const name of variants) {
+      const definition = icon(name);
+      assert.deepEqual(
+        definition.sizes[size].nodes[0],
+        base.nodes[0],
+        `${name}/${size}: changing bookmark state changes the ribbon.`,
+      );
+      assert.deepEqual(paintedBounds(definition.sizes[size]), paintedBounds(base));
+      assertClear(definition, size, [0], detailNodes(definition, size, 1));
+    }
+  }
+});
+
 test('folder variants share their body and leave clear space around internal marks', () => {
   for (const size of [16, 24]) {
     const frame = icon('folder-plus').sizes[size].nodes[0];
