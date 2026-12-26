@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The database cylinder and separate operation mark occupy a shared square drawing frame."
+      "reason": "The upper ellipse, cylinder width and layer curves retain the base database coordinates and center axis. The lower-right side and layer rims open only for the separate complete action mark; the cylinder is not narrowed or recentered."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "Open cylinder counters and clear operation marks remain balanced at toolbar sizes."
+      "reason": "The upper ellipse, cylinder width and layer curves retain the base database coordinates and center axis. The lower-right side and layer rims open only for the separate complete action mark; the cylinder is not narrowed or recentered."
     }
   }
 }
