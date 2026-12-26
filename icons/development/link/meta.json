@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The link ends meet the rounded shoulders tangentially, with clear openings around the central diagonal."
+      "reason": "Two interlocking links follow a 45-degree axis in a centered square. Circular bends and wider openings keep the links separate at the text size."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The link ends meet the rounded shoulders tangentially, with clear openings around the central diagonal."
+      "reason": "Matching circular bends keep both links balanced around the square center. Short straight shoulders retain the link shape at the larger size."
     }
   }
 }
