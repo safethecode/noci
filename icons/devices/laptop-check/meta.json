@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The complete device frame and status marker retain clear spaces at text size."
+      "reason": "All laptop states share the wider landscape display and shallow tapered base. The text master keeps enough display height for a complete search counter and 1px around status marks."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The complete device frame and full status marker stay centered inside the shared square frame."
+      "reason": "All laptop states share the landscape display and shallow tapered base. Status marks sit in the same usable screen area with 1.5px clear space."
     }
   }
 }
