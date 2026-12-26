@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "reason": "One compact speaker keeps the same dimensions and position across output, low, high and mute states. Low retains the inner high-volume wave; high adds the separate outer wave."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The speaker outline closes with matching top and bottom positions along its straight back edge."
+      "reason": "One compact speaker keeps the same dimensions and position across output, low, high and mute states. Low retains the inner high-volume wave; high adds the separate outer wave."
     }
   }
 }

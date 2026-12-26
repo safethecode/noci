@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "A compact speaker retains the family’s 45-degree cone edges and shares its base with volume-x. Two separately drawn waves have at least 1px of space."
+      "reason": "One compact speaker keeps the same dimensions and position across output, low, high and mute states. Low retains the inner high-volume wave; high adds the separate outer wave."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The compact speaker shares volume-x geometry and retains the family’s cone angles; the two longer waves keep at least 1.5px of space. The outer arc stays within the 3px inset."
+      "reason": "One compact speaker keeps the same dimensions and position across output, low, high and mute states. Low retains the inner high-volume wave; high adds the separate outer wave."
     }
   }
 }

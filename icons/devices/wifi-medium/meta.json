@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "reason": "The round origin dot and every retained wave keep their full-strength coordinates. Full strength uses three waves, medium two and low one, so low remains recognizable as Wi-Fi without moving the origin."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "Expanded clearances inside the 18 × 18 drawing frame."
+      "reason": "The round origin dot and every retained wave keep their full-strength coordinates. Full strength uses three waves, medium two and low one, so low remains recognizable as Wi-Fi without moving the origin."
     }
   }
 }

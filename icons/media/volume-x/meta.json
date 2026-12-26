@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The compact speaker matches volume-high and retains the family’s 45-degree cone edges, leaving 1px before the cross."
+      "reason": "One compact speaker keeps the same dimensions and position across output, low, high and mute states. Low retains the inner high-volume wave; high adds the separate outer wave."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The compact speaker matches volume-high with separately tuned proportions and at least 1.5px of space before the larger cross."
+      "reason": "One compact speaker keeps the same dimensions and position across output, low, high and mute states. Low retains the inner high-volume wave; high adds the separate outer wave."
     }
   }
 }

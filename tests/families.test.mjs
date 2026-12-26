@@ -103,3 +103,88 @@ test('crosshair tick caps stay out of the circular opening', () => {
     assert.equal(ticks, 4);
   }
 });
+
+function strokeSubpaths(nodes) {
+  const paths = [];
+  for (const [tag, attrs] of nodes) {
+    if (tag !== 'path') {
+      continue;
+    }
+    let current = [];
+    for (const segment of svgpath(attrs.d).abs().unshort().segments) {
+      if (segment[0] === 'M' && current.length) {
+        paths.push(current);
+        current = [];
+      }
+      current.push(segment);
+    }
+    if (current.length) {
+      paths.push(current);
+    }
+  }
+  return paths;
+}
+
+test('laptop states preserve the same screen and keyboard body', () => {
+  for (const size of [16, 24]) {
+    for (const suffix of ['check', 'minus', 'plus', 'search', 'warning', 'x']) {
+      assert.deepEqual(
+        icon(`laptop-${suffix}`).sizes[size].nodes[0],
+        icon('laptop').sizes[size].nodes[0],
+      );
+    }
+  }
+});
+
+test('volume levels and mute states retain one speaker silhouette', () => {
+  for (const size of [16, 24]) {
+    for (const name of ['volume-low', 'volume-high', 'volume-off', 'volume-x']) {
+      assert.deepEqual(
+        paintedBounds(body(name, size)),
+        paintedBounds(body('volume', size)),
+        `${name}/${size}: the speaker changes size or position.`,
+      );
+    }
+  }
+});
+
+test('low volume retains only the inner high-volume wave at both optical sizes', () => {
+  for (const size of [16, 24]) {
+    const low = strokeSubpaths(icon('volume-low').sizes[size].nodes.slice(1));
+    const high = strokeSubpaths(icon('volume-high').sizes[size].nodes.slice(1));
+    assert.equal(low.length, 1, `volume-low/${size}: expected one wave.`);
+    assert.equal(high.length, 2, `volume-high/${size}: expected two waves.`);
+    assert.deepEqual(low[0], high[0], `volume-low/${size}: the retained wave moves.`);
+  }
+});
+
+test('Wi-Fi strength preserves the origin and retains nested broadcast arcs', () => {
+  for (const size of [16, 24]) {
+    const full = icon('wifi').sizes[size].nodes;
+    const origin = full.find(([tag]) => tag === 'circle');
+    assert.ok(origin, `wifi/${size}: expected a visible broadcast origin.`);
+    const fullArcs = strokeSubpaths(full);
+    assert.equal(fullArcs.length, 3);
+    for (const [name, expected] of [
+      ['wifi-low', 1],
+      ['wifi-medium', 2],
+      ['wifi', 3],
+    ]) {
+      const nodes = icon(name).sizes[size].nodes;
+      assert.deepEqual(
+        nodes.find(([tag]) => tag === 'circle'),
+        origin,
+        `${name}/${size}: the origin moves.`,
+      );
+      assert.deepEqual(
+        strokeSubpaths(nodes),
+        fullArcs.slice(3 - expected),
+        `${name}/${size}: retained arcs move or disappear.`,
+      );
+    }
+    assert.deepEqual(
+      icon('wifi-off').sizes[size].nodes.find(([tag]) => tag === 'circle'),
+      origin,
+    );
+  }
+});
