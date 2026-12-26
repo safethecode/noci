@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The folder outline uses tangent quarter-ellipse corners and keeps the shared tab proportions."
+      "reason": "The rounded corners and tab match the ordinary folder states."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The folder outline uses tangent quarter-ellipse corners and keeps the shared tab proportions."
+      "reason": "The tab join, circular corners and bottom edge match the ordinary folder states."
     }
   }
 }
