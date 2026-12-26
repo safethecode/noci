@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The body and clear round-headed keyhole match the closed state; the lifted shackle stays visibly open."
+      "reason": "The compact body and keyhole match the other lock state. A full circular shackle opens clearly to the right."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The fixed body and round-headed keyhole match the closed state while the shackle opens above the right side."
+      "reason": "The compact body and keyhole match the other lock state. A full circular shackle opens clearly to the right."
     }
   }
 }
