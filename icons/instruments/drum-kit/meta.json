@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "reason": "A shallow mounted tom is offset above the larger round bass drum; a curved cymbal and exposed stand remain distinct from both drum counters."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "Expanded clearances inside the 18 × 18 drawing frame."
+      "reason": "The shallow tom, large bass drum with feet and curved cymbal form an offset kit rather than stacked circular symbols."
     }
   }
 }
