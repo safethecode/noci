@@ -1,7 +1,7 @@
 {
   "name": "credit-card-plus",
   "category": "finance",
-  "description": "A complete payment card and stripe beside a complete plus sign.",
+  "description": "A payment card with a stripe, short lower mark and a separate upper-right plus mark.",
   "tags": ["payment", "plus", "card"],
   "directional": false,
   "useCase": "Add a payment card.",
@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The full card keeps its proportions and complete stripe; a separate upper-right status marker balances the combined square silhouette."
+      "reason": "The card outline keeps the base width, height, corner radius and axes. The short lower mark starts a quarter unit farther inside the left edge to retain 1px of clear space. Only the upper-right outline and stripe open where the separate status mark needs clear space."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The full card, stripe and complete status marker retain the same proportions and generous clear gaps."
+      "reason": "The card outline keeps the base width, height, corner radius and axes. The stripe and lower mark keep their shared coordinates. Only the upper-right outline and stripe open where the separate status mark needs clear space."
     }
   }
 }
