@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The open lower-right rim leaves clear space for the complete action mark, while the upper ellipse and two lower layers identify the database."
+      "reason": "The upper ellipse, cylinder width and layer curves retain the base database coordinates and center axis. The lower-right side and layer rims open only for the separate complete action mark; the cylinder is not narrowed or recentered."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The complete action mark remains separate from the database layers, with shared margins around the full square drawing frame."
+      "reason": "The upper ellipse, cylinder width and layer curves retain the base database coordinates and center axis. The lower-right side and layer rims open only for the separate complete action mark; the cylinder is not narrowed or recentered."
     }
   }
 }
