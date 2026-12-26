@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "The circular arrow keeps its open shape and stays within the 2px inset, separate from the database body."
+      "reason": "The upper ellipse, cylinder width and layer curves retain the base database coordinates and center axis. The lower-right side and layer rims open only for the separate complete action mark; the cylinder is not narrowed or recentered."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The full database body remains separate from the open curved arrow and its complete solid arrowhead."
+      "reason": "The upper ellipse, cylinder width and layer curves retain the base database coordinates and center axis. The lower-right side and layer rims open only for the separate complete action mark; the cylinder is not narrowed or recentered."
     }
   }
 }
