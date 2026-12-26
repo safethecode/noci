@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "reason": "A compact open D grip leaves a long straight shaft exposed above the broad pointed digging blade."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "Expanded clearances inside the 18 × 18 drawing frame."
+      "reason": "The smaller D grip and extended shaft preserve a natural shovel proportion above the tapered digging blade."
     }
   }
 }
