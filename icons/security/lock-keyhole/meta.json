@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "A round keyhole head stays wider than its stem, with clear space above and below the mark."
+      "reason": "The compact body and keyhole match the open state. The round shackle closes on the same fixed body."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "The keyhole has a distinct round head and stem, centered between the inner body edges."
+      "reason": "The compact body and keyhole match the open state. The round shackle closes on the same fixed body."
     }
   }
 }
