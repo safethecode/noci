@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "reason": "The lower bulb contour ends before the slash with a clear native-size exit, avoiding a trapped white wedge at their crossing."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "Expanded clearances inside the 18 × 18 drawing frame."
+      "reason": "The lower bulb contour ends before the slash with more than 1.5px of clear space, keeping the lower white exit open at native pixel densities."
     }
   }
 }
