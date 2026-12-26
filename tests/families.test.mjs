@@ -188,3 +188,41 @@ test('Wi-Fi strength preserves the origin and retains nested broadcast arcs', ()
     );
   }
 });
+
+test('card states keep the same unoccluded outer dimensions', () => {
+  for (const size of [16, 24]) {
+    for (const suffix of ['check', 'minus', 'plus', 'search', 'warning', 'x']) {
+      assert.deepEqual(
+        paintedBounds(body(`credit-card-${suffix}`, size)),
+        paintedBounds(body('credit-card', size)),
+        `credit-card-${suffix}/${size}: card dimensions drift.`,
+      );
+    }
+  }
+});
+
+test('database states retain the complete base ellipse and its axis', () => {
+  for (const size of [16, 24]) {
+    const base = strokeSubpaths(icon('database').sizes[size].nodes)[0];
+    assert.equal(base.at(-1)[0], 'Z');
+    for (const suffix of [
+      'check',
+      'download',
+      'edit',
+      'minus',
+      'plus',
+      'refresh',
+      'search',
+      'settings',
+      'upload',
+      'x',
+    ]) {
+      const top = strokeSubpaths(icon(`database-${suffix}`).sizes[size].nodes)[0];
+      assert.deepEqual(
+        top,
+        base,
+        `database-${suffix}/${size}: top ellipse shape or position changes.`,
+      );
+    }
+  }
+});
