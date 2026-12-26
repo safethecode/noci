@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "A distinct window sits below the beak and above two separated tone holes; the lower foot stays flared."
+      "reason": "The straight tube leaves a full pixel around the wind window and tone holes; larger holes on adjusted vertical pixel phases stay visible at native size."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "A distinct window sits below the beak and above two separated tone holes; the lower foot stays flared."
+      "reason": "The straight recorder tube preserves its long woodwind shape while leaving at least 1.5px of clear space around the window and tone holes."
     }
   }
 }
