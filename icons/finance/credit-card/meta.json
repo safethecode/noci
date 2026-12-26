@@ -9,11 +9,11 @@
   "optical": {
     "16": {
       "offset": [0, 0],
-      "reason": "Simplified detail and balanced spacing inside the 12 × 12 drawing frame."
+      "reason": "The card outline keeps the base width, height, corner radius and axes. The short lower mark starts a quarter unit farther inside the left edge to retain 1px of clear space."
     },
     "24": {
       "offset": [0, 0],
-      "reason": "Expanded clearances inside the 18 × 18 drawing frame."
+      "reason": "The card outline keeps the base width, height, corner radius and axes. The stripe and lower mark keep their shared coordinates."
     }
   }
 }
